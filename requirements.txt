@@ -1,0 +1,3 @@
+numpy
+scipy
+openpyxl   # only for make_csv.py and scan_columns.py

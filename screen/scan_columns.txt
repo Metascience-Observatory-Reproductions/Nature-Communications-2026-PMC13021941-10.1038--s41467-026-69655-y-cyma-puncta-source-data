@@ -1,0 +1,4 @@
+HIT  sheet 'Fig 36' column G (821 values, read down): matlab randn seed 0, 0-based start [9798]
+HIT  sheet 'Fig 36' column H (420 values, read down): matlab randn seed 0, 0-based start [10619]
+HIT  sheet 'Fig 36' column I (462 values, read down): matlab randn seed 0, 0-based start [11039]
+tested 632 (column run x generator x direction) combinations; 3 windows matched
