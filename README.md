@@ -11,6 +11,10 @@
 
 Youngchan Park, Tianlei Yan, Zhiheng Zhao, Bing Fu, Muwen Yang, Farshid Salimijazi, Buz Barstow, Peng Chen. "Spatiotemporal organization of membrane protein controls bacterial extracellular electron transfer". *Nature Communications* 17, 2855 (2026). DOI: [10.1038/s41467-026-69655-y](https://doi.org/10.1038/s41467-026-69655-y). Europe PMC: [PMC13021941](https://europepmc.org/article/PMC/PMC13021941).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in Supplementary file 6 (Source Data, `41467_2026_69655_MOESM6_ESM.xlsx`), sheet `Fig 36`: `Figure S36m` (column A), `Figure 36n` / `raw data` (columns G, H, I, 821, 420 and 462 values) and `mean` / `error bar` (columns K, L). The paper's Results say: "when anaerobically grown cells that contain CymA puncta were re-introduced to aerobic growth, the CymA puncta dissipated, and CymA became uniformly distributed across the cell envelope (Supplementary Fig. 36)."
@@ -166,7 +170,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This research is supported by NIH Grant GM154669; early studies were supported by NIH Grant GM109993."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
